@@ -1,0 +1,4 @@
+Model,Test_Q3
+Windowed MLP,0.7844
+Dilated CNN,0.7771
+CNN + BiLSTM,0.7774
